@@ -32,7 +32,7 @@ body:
     attributes:
       label: Sambok Version
       description: Please provide the Sambok version you are using. This can be found in the top left corner of your Sambok dashboard.
-      placeholder: "v1.0.2-beta.02"
+      placeholder: "v1.0.2"
     validations:
       required: true
 
