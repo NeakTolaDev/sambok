@@ -1,0 +1,2 @@
+<?php
+/* sambok child theme */
